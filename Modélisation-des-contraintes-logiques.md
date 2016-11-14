@@ -7,7 +7,7 @@ Les contraintes sont les suivantes :
 - Unicité : la région n'a qu'une seule couleur
 - Adjacence : les régions voisines n'ont pas la même couleur
 
-On modélise chaque propriétés par une clause ou un ensemble des clauses disjonctives :
+On modélise chaque propriétés par une formule à mettre en CNF :
 - Existence : chaque case (i,j) représente une clause (φ{i,j,c0} \/ φ{i,j,c1} \/ φ{i,j,c2} \/ φ{i,j,c3})
-- Unicité : chaque case (i,j) représente une formule (φ{i,j,c0} ⊕ φ{i,j,c1} ⊕ φ{i,j,c2} ⊕ φ{i,j,c3}) à transformer en CNF
-- Adjacence : TODO
+- Unicité : chaque case (i,j) représente une formule (φ{i,j,c0} ⊕ φ{i,j,c1} ⊕ φ{i,j,c2} ⊕ φ{i,j,c3})
+- Adjacence : chaque (i,j) représente une formule φ{i,j,c0} => (¬φ{i,j,c1} /\ ¬φ{i,j,c2} /\ ¬φ{i,j,c3}) pour toute couleur c à la place de c0
