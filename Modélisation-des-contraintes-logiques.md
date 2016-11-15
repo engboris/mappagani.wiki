@@ -3,7 +3,7 @@ Le but est de construire une fonction qui à partir d'une liste de seeds/germes 
 Données : 
 - S = {s<sub>0</sub>, s<sub>1</sub>, ..., s<sub>n</sub>} la liste de seeds
 - M la matrice d'adjacence
-- voisins(s<sub>i</sub>) = {v<sub>0</sub>, v<sub>1</sub>, v<sub>n</sub>} la fonction qui renvoie les voisins d'un germe i
+- voisins(s<sub>i</sub>) = {v<sub>0</sub>, v<sub>1</sub>, ..., v<sub>n</sub>} la fonction qui renvoie les voisins d'un germe s<sub>i</sub>
 - L'ensemble des 4 couleurs est {c<sub>0</sub>, c<sub>1</sub>, c<sub>2</sub>, c<sub>3</sub>}
 
 On note φ<sub>{i,c}</sub> pour "La région de germe identifiée par i dans la matrice d'adjacence est coloriée avec la couleur c".
